@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marci Metzger Homes</title>
+  <link rel="icon" type="image/png" href="images/tablogo.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+		<img src="images/logo.png" alt="Marci Metzger Homes Logo" height="50" class="d-inline-block align-text-top">
+	  </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#search">Search</a></li>
+          <li class="nav-item"><a class="nav-link" href="#listings">Listings</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Find Your Dream Home</h1>
+      <p class="lead mb-4">Helping you buy, sell, and love where you live.</p>
+      <a href="#search" class="btn btn-primary btn-lg">Start Searching</a>
+    </div>
+  </header>
+
+  <!-- Search Listings Section -->
+  <section id="search" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Search for properties</h2>
+      <form class="row g-3 justify-content-center">
+        <div class="col-md-3">
+          <input type="text" class="form-control" placeholder="City or ZIP">
+        </div>
+        <div class="col-md-3">
+          <select class="form-select">
+            <option selected>Property Type</option>
+            <option>House</option>
+            <option>Condo</option>
+            <option>Lot</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <select class="form-select">
+            <option selected>Price Range</option>
+            <option>₱1M - ₱5M</option>
+            <option>₱5M - ₱10M</option>
+            <option>₱10M+</option>
+          </select>
+        </div>
+        <div class="col-md-2">
+          <button class="btn btn-primary w-100">Search</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Listings Section -->
+  <section id="listings" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Featured Properties</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm">
+            <img src="images/property1.jpg" class="card-img-top" alt="Property 1">
+            <div class="card-body">
+              <h5 class="card-title">4924 E Cactus Canyon Dr</h5>
+              <p class="card-text text-muted">3 Beds • 2 Baths • 2,100 sqft</p>
+              <a href="#" class="btn btn-outline-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm">
+            <img src="images/property2.jpg" class="card-img-top" alt="Property 2">
+            <div class="card-body">
+              <h5 class="card-title">2061 Iroquois Ave Pahrump</h5>
+              <p class="card-text text-muted">5 Beds • 4 Baths • 4,800 sqft</p>
+              <a href="#" class="btn btn-outline-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm">
+            <img src="images/property3.jpg" class="card-img-top" alt="Property 3">
+            <div class="card-body">
+              <h5 class="card-title">4893 E Cedar Creek Way</h5>
+              <p class="card-text text-muted">2 Beds • 2 Baths • 1,200 sqft</p>
+              <a href="#" class="btn btn-outline-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Get It Sold Section -->
+  <section id="get-sold" class="get-it-sold-section">
+    <div class="container">
+      <h2>Get It Sold — Fast & Stress-Free</h2>
+      <p class="lead mb-4">With nearly 90 clients in 2021 and closed 28.5 million in sales!</p>
+	  <p class="lead mb-4">We help homeowners sell their properties at the best price with professional marketing and expert guidance.</p>
+      <a href="#contact" class="btn btn-light btn-lg">Request a Consultation</a>
+    </div>
+  </section>
+
+  <!-- Our Services Section -->
+  <section id="services" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Our Services</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="p-4 shadow-sm rounded bg-white h-100">
+            <img src="images/realestate.jpg" class="mb-3 service-icon" alt="Buy Icon">
+            <h5>Real Estate Done Right</h5>
+            <p>
+			Nervous about your property adventure? Don’t be. Whether you're getting ready to buy or sell your residence, looking at investment properties, or just curious about the markets, our team ensures you get the best experience possible!
+			</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 shadow-sm rounded bg-white h-100">
+            <img src="images/commercial.jpg" class="mb-3 service-icon" alt="Sell Icon">
+            <h5>Commercial & Residential</h5>
+            <p>
+			Large or small, condo or mansion, we can find it and get at the price that's right. Fixer-uppers? Luxury? We can help with all of it! We live, work, and play in this community. Happy to help you find where to put you hard-earned dollars.
+			</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-4 shadow-sm rounded bg-white h-100">
+            <img src="images/expertise.jpg" class="mb-3 service-icon" alt="Consult Icon">
+            <h5>Rely on Expertise</h5>
+            <p>
+				If you have questions about affordability, credit, and loan options, trust us to connect you with the right people to get the answers you need in a timely fashion. 
+				We make sure you feel confident and educated every step of the way.
+			</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marci Section -->
+  <section id="marci" class="py-5 bg-light">
+  <div class="container">
+    <div class="row justify-content-center align-items-center">
+      <div class="col-md-4 mb-4 text-center">
+        <img src="images/marci.jpg" alt="Marci Metzger" class="img-fluid rounded-circle shadow-lg" style="max-width: 250px;">
+      </div>
+      <div class="col-md-6 text-md-start text-center">
+        <h2 class="display-6 fw-bold mb-3">Marci Metzger</h2>
+        <p class="lead mb-4">
+			Marci was a REALTOR, then licensed Broker, in Washington State. Having helped buyers and sellers in many markets since 1995, she is a wealth of knowledge.
+        </p>
+        <div>
+           <a href="mailto:marci@example.com" class="btn btn-outline-primary me-2 mb-2">
+            <img src="images/email.png" alt="Email Icon" class="icon-btn"> Email
+          </a>
+          <a href="tel:+1234567890" class="btn btn-outline-primary me-2 mb-2">
+            <img src="images/linkedin.png" alt="LinkedIn Icon" class="icon-btn"> LinkedIn
+          </a>
+          <a href="https://facebook.com/marcimetzger" target="_blank" class="btn btn-outline-primary me-2 mb-2">
+            <img src="images/facebook.png" alt="Facebook Icon" class="icon-btn"> Facebook
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Get in Touch</h2>
+      <form class="mx-auto" style="max-width:600px;">
+        <div class="mb-3"><input type="text" class="form-control" placeholder="Your Name" required></div>
+        <div class="mb-3"><input type="email" class="form-control" placeholder="Your Email" required></div>
+        <div class="mb-3"><textarea class="form-control" rows="4" placeholder="Your Inquiry"></textarea></div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-3 text-muted border-top">
+    <small>© 2025 Marci Metzger Homes | Designed by Anzel Tolentino</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
